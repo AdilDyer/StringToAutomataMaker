@@ -1,4 +1,4 @@
-# AutomataGPT: English → DFA Designer
+# AutomataGPT: English/Hinglish → DFA Designer
 
 > *Describe a formal language in plain English. Get a verified, minimized DFA.*
 
